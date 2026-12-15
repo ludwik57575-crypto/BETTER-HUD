@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "betterhud",
+  "version": "${version}",
+  "name": "Better HUD",
+  "description": "Only FPS, ms and coords. Open chat and right-click to add them.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.betterpainting.hud.BetterHud"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "fabric-api": "*"
+  }
+}
